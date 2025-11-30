@@ -1,0 +1,2 @@
+# servidor
+Repositorio do SNPSMP
